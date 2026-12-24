@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>격류: 협곡 래프팅 무료 체험판</title>
+<title>Raft Rush: 급류 래프팅 무료 체험판</title>
 <meta name="description" content="설치 없이 브라우저에서 바로 타는 3D 급류 래프팅. 빙하 협곡 2.6km를 내려가 마지막 19미터 폭포까지 가 보세요.">
-<meta property="og:type" content="website"><meta property="og:title" content="격류: 협곡 래프팅 무료 체험판"><meta property="og:description" content="설치 없이 브라우저에서 바로 타는 3D 급류 래프팅. 빙하 협곡 2.6km를 내려가 마지막 19미터 폭포까지 가 보세요."><meta property="og:url" content="https://nekarose.github.io/gyeokryu-site/play/"><meta property="og:image" content="https://nekarose.github.io/gyeokryu-site/share.jpg"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="Raft Rush: 급류 래프팅 무료 체험판"><meta property="og:description" content="설치 없이 브라우저에서 바로 타는 3D 급류 래프팅. 빙하 협곡 2.6km를 내려가 마지막 19미터 폭포까지 가 보세요."><meta property="og:url" content="https://nekarose.github.io/gyeokryu-site/play/"><meta property="og:image" content="https://nekarose.github.io/gyeokryu-site/share.jpg"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" href="lib/BlackHanSans.ttf" as="font" type="font/ttf" crossorigin>
@@ -14,10 +14,10 @@
 .app{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:15px}.app a,.legal a{color:var(--ink);text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}.legal{display:flex;gap:16px;font-size:13px;opacity:.85}
 .tc,.touch .kb{display:none!important}.touch .tc{display:grid!important}#rot{display:none}@media(max-width:720px) and (orientation:portrait){.touch #rot{display:block}}
 html:not([data-l]) #load>*{visibility:hidden}html #title{justify-content:flex-start}.tag{margin-top:auto}#title>*{flex:none}
-.lang{position:absolute;right:18px;top:14px}html[lang=en] h1{font-size:clamp(58px,12vw,150px)}html[lang=en] #load h2{font-size:58px}
+.lang{position:absolute;right:18px;top:14px}html h1{font-size:clamp(58px,12vw,150px)}html #load h2{font-size:58px}
 @media(max-width:720px) and (orientation:portrait){html #title{gap:12px}#title .opt{grid-template-columns:1fr;gap:4px}#title .seg button{padding:6px 11px}.lang{position:static;margin-top:auto;align-self:flex-end}.tag{margin:-46px 0 14px}}
 @media(max-height:560px){.legal{position:absolute;right:18px;bottom:8px}}
-@media(max-height:430px){.scr{padding:10px 18px!important}#title .opt{display:none}h1{font-size:84px!important}html[lang=en] h1{font-size:60px!important}#result h2{font-size:24px!important}#grade{font-size:62px!important}#total{font-size:32px!important}#result>div{gap:5px!important;width:min(640px,100%)!important}#rows{grid-template-columns:1fr 1fr 1fr!important;font-size:13px}#result .app span{display:none}#result .row{gap:8px}.box{padding:14px 20px!important;gap:8px!important}.box h2{font-size:26px!important}.keys{gap:4px 14px!important}kbd{padding:4px 8px!important}.box p{font-size:14px;line-height:1.35}.box .go{padding:8px 20px!important}}
+@media(max-height:430px){.scr{padding:10px 18px!important}#title .opt{display:none}h1{font-size:60px!important}#result h2{font-size:24px!important}#grade{font-size:62px!important}#total{font-size:32px!important}#result>div{gap:5px!important;width:min(640px,100%)!important}#rows{grid-template-columns:1fr 1fr 1fr!important;font-size:13px}#result .app span{display:none}#result .row{gap:8px}.box{padding:14px 20px!important;gap:8px!important}.box h2{font-size:26px!important}.keys{gap:4px 14px!important}kbd{padding:4px 8px!important}.box p{font-size:14px;line-height:1.35}.box .go{padding:8px 20px!important}}
 :root{color-scheme:dark;--ink:#f7f1e3;--deep:#062a30;--red:#e8431c;--sun:#ffc933;--aqua:#35d3c4;--disp:"Black Han Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -82,11 +82,11 @@ kbd{font:700 14px/1 inherit;font-family:inherit;background:var(--ink);color:#062
 </head>
 <body>
 <canvas id="view" tabindex="-1" aria-label="래프팅 게임 화면"></canvas>
-<div id="load"><h2>격류</h2><i><b id="bar"></b></i><p id="loadmsg" role="status">불러오는 중</p></div>
+<div id="load"><h2>Raft Rush</h2><i><b id="bar"></b></i><p id="loadmsg" role="status">불러오는 중</p></div>
 
 <section id="title" class="scr" hidden>
   <div class="seg lang"><button type="button" data-v="ko" lang="ko">한국어</button><button type="button" data-v="en" lang="en">English</button></div><span class="tag">무료 체험판</span>
-  <h1>격류</h1>
+  <h1>Raft Rush</h1>
   <p class="sh">빙하가 깎은 협곡 2.6km. 파도를 타고 뛰어올라 마지막 19미터 폭포까지 내려가세요.</p>
   <div class="row"><button class="go" id="go" type="button">출발</button><button class="sub" id="how" type="button">조작법</button><span id="best" class="sh"></span></div>
   <div class="opt sh"><span>시간대</span><div class="seg" id="time1"></div><span>화질</span><div class="seg" id="tier1"></div></div>

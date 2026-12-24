@@ -44,7 +44,7 @@ async function boot() {
   prog(.47, '바위 결을 새기는 중'); await tick(); makeTextures(renderer, T.tex || 1024);
   await run(makeSky(renderer, S.time, T.sky || (innerWidth * devicePixelRatio > 1500 ? 3072 : 2048)), .5, .68, '구름을 띄우는 중');
   flora = new Flora(river, world); await run(flora.build(renderer), .68, .84, '숲을 심는 중');
-  try { await Promise.race([document.fonts.load('900 46px "Black Han Sans"', '격류'), new Promise(r => setTimeout(r, 2500))]); } catch { }
+  try { await Promise.race([document.fonts.load('900 46px "Black Han Sans"', 'Raft Rush'), new Promise(r => setTimeout(r, 2500))]); } catch { }
   game = new Game(river); bot = new Bot(game, 1); raft = new RaftView(); await run(raft.build(), .84, .87, '승무원을 태우는 중'); fx = new FX(river, world, TIERS[cur]); fx.sprites(renderer); water = new Water(river, TIERS[cur]); gates = makeGates();
   G3.opaque.add(world.group, flora.group, raft.root, gates.group, ...raft.crew.map(c => c.me)); for (const m of world.fallM) G3.fx.add(m); G3.fx.add(fx.group); G3.water.add(water.group);
   makeBirds(); post = new Post(renderer, TIERS[cur]); resize(); prog(.88, '급류를 푸는 중'); await tick();
