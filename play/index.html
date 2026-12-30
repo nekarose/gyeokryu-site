@@ -12,7 +12,7 @@
 <style>
 @font-face{font-family:"Black Han Sans";src:url(vendor/BlackHanSans.ttf);font-display:swap}
 .tag{background:var(--sun);color:#06292f;font-weight:700;padding:3px 12px;border-radius:5px}
-.app{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:15px}.app a,.legal a{color:var(--ink);text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}.legal{display:flex;gap:16px;font-size:13px;opacity:.85}
+.app{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:15px}.app a,.legal a{color:var(--ink);text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}.app .store{padding:0 18px;border-radius:6px;background:var(--ink);color:#06292f;font-weight:700;text-decoration:none;text-shadow:none}.app .store:hover{background:#fff}.legal{display:flex;gap:16px;font-size:13px;opacity:.85}
 .tc,.touch .kb{display:none!important}.touch .tc{display:grid!important}#rot{display:none}@media(max-width:720px) and (orientation:portrait){.touch #rot{display:block}}
 html:not([data-l]) #load>*{visibility:hidden}html #title{justify-content:flex-start}.tag{margin-top:auto}#title>*{flex:none}
 .lang{position:absolute;right:18px;top:14px}html h1{font-size:clamp(58px,12vw,150px)}html #load h2{font-size:58px}
@@ -91,7 +91,7 @@ kbd{font:700 14px/1 inherit;font-family:inherit;background:var(--ink);color:#062
   <div class="row"><button class="go" id="go" type="button">출발</button><button class="sub" id="how" type="button">조작법</button><span id="best" class="sh"></span></div>
   <div class="opt sh"><span>시간대</span><div class="seg" id="time1"></div><span>화질</span><div class="seg" id="tier1"></div></div>
   <span id="rot" class="sh">휴대폰을 옆으로 눕히면 더 넓게 보입니다.</span>
-  <div class="app sh"><span>앱에는 초록 계곡, 단풍 계곡, 붉은 협곡도 있습니다.</span><a class="ask" href="../test/">앱 테스터 신청</a></div>
+  <div class="app sh"><span>앱에는 코스가 10개 있습니다.</span><a class="store" href="https://apps.apple.com/app/id6852004607" target="_blank" rel="noopener">App Store에서 받기</a><a class="ask" href="../test/">Android 테스터 신청</a></div>
   <div class="legal sh"><a href="../privacy/#web">개인정보</a><a href="../support/">문의</a></div>
 </section>
 
@@ -105,7 +105,7 @@ kbd{font:700 14px/1 inherit;font-family:inherit;background:var(--ink);color:#062
   <div class="opt"><span>시간대</span><div class="seg" id="time2"></div><span>화질</span><div class="seg" id="tier2"></div><span>소리</span><div class="seg" id="snd"></div><span>음악</span><div class="seg" id="mus"></div></div>
   <div class="row"><button class="go" id="resume" type="button">계속하기</button><button class="sub" id="restart" type="button">처음부터</button><button class="sub" id="home" type="button">첫 화면</button></div></div></section>
 
-<section id="result" class="scr" hidden><div><h2 id="rtitle">협곡 완주</h2><div class="gr"><div id="grade">A</div><div><div>총점</div><div id="total">0</div></div></div><dl id="rows"></dl><div class="row"><button class="go" id="again" type="button">다시 타기</button><button class="sub" id="home2" type="button">첫 화면</button></div><div class="app"><span>더 많은 코스는 앱에서 탈 수 있습니다.</span><a class="ask" href="../test/">앱 테스터 신청</a></div></div></section>
+<section id="result" class="scr" hidden><div><h2 id="rtitle">협곡 완주</h2><div class="gr"><div id="grade">A</div><div><div>총점</div><div id="total">0</div></div></div><dl id="rows"></dl><div class="row"><button class="go" id="again" type="button">다시 타기</button><button class="sub" id="home2" type="button">첫 화면</button></div><div class="app"><span>앱에는 코스가 10개 있습니다.</span><a class="store" href="https://apps.apple.com/app/id6852004607" target="_blank" rel="noopener">App Store에서 받기</a><a class="ask" href="../test/">Android 테스터 신청</a></div></div></section>
 
 <div id="hud" class="sh" hidden>
   <div id="speed"></div><div id="hurt"></div>
